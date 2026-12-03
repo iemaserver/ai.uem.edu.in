@@ -8,11 +8,11 @@ const TopBar = () => (
         {departmentInfo.shortName} | {departmentInfo.institutionShort}
       </span>
       <div className="flex items-center gap-4">
-        <a href={`tel:${departmentInfo.phone}`} className="flex items-center gap-1 opacity-80 hover:opacity-100 transition-opacity">
+        <a href={`tel:${departmentInfo.phone}`} className="flex items-center gap-1 opacity-95 hover:opacity-100 transition-opacity">
           <Phone className="w-3 h-3" />
           {departmentInfo.phone}
         </a>
-        <a href={`mailto:${departmentInfo.email}`} className="flex items-center gap-1 opacity-80 hover:opacity-100 transition-opacity">
+        <a href={`mailto:${departmentInfo.email}`} className="flex items-center gap-1 opacity-95 hover:opacity-100 transition-opacity">
           <Mail className="w-3 h-3" />
           {departmentInfo.email}
         </a>

@@ -43,10 +43,10 @@ const Footer = () => (
             </div>
             <div>
               <div className="font-display font-bold text-sm">{departmentInfo.shortName}</div>
-              <div className="text-xs opacity-70">{departmentInfo.institutionShort}</div>
+              <div className="text-xs opacity-90">{departmentInfo.institutionShort}</div>
             </div>
           </div>
-          <div className="space-y-2 text-sm opacity-80">
+          <div className="space-y-2 text-sm opacity-90">
             <p className="flex items-start gap-2">
               <MapPin className="w-4 h-4 mt-0.5 shrink-0" />
               {departmentInfo.address}
@@ -71,7 +71,7 @@ const Footer = () => (
                 <li key={link.href}>
                   <Link
                     to={link.href}
-                    className="text-sm opacity-70 hover:opacity-100 transition-opacity"
+                    className="text-sm opacity-90 hover:opacity-100 transition-opacity"
                   >
                     {link.label}
                   </Link>
@@ -84,7 +84,7 @@ const Footer = () => (
 
       {/* Bottom Bar */}
       <div className="mt-10 pt-6 border-t border-primary-foreground/10 flex flex-col sm:flex-row items-center justify-center gap-4">
-        <p className="text-xs opacity-60">
+        <p className="text-xs opacity-85">
           © {new Date().getFullYear()} {departmentInfo.name}, {departmentInfo.institutionShort}. All rights reserved.
         </p>
       </div>

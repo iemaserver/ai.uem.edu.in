@@ -28,13 +28,13 @@ const HeroSection = () => (
     <div className="container relative z-10 flex items-center justify-between">
       {/* Text */}
       <div className="max-w-[600px] text-primary-foreground">
-        <p className="text-sm font-medium tracking-wide opacity-80 mb-3 font-body">
+        <p className="text-sm font-medium tracking-wide opacity-95 mb-3 font-body">
           Department of {departmentInfo.shortName} | {departmentInfo.institutionShort}
         </p>
         <h1 className="font-display text-2xl md:text-3xl font-bold leading-[1.1] mb-4">
           {departmentInfo.name}
         </h1>
-        <p className="text-base md:text-lg opacity-85 mb-8 font-body leading-relaxed">
+        <p className="text-base md:text-lg opacity-95 mb-8 font-body leading-relaxed">
           {departmentInfo.tagline}
         </p>
         <div className="flex flex-wrap gap-3">

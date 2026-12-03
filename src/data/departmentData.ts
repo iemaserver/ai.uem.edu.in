@@ -2463,25 +2463,6 @@ export const patents: Patent[] = [
     year: 2026,
     status: "Filed" as const,
   },
-  {
-    id: 11,
-    title:
-      "Intelligent IoT-Based Acoustic Leakage Detection and Predictive Monitoring in Pipeline Infrastructure",
-    inventors: "Dr. Anjan Kumar Payra, Prof. Debdatta Chatterjee",
-    applicationNo: "IN202641010124",
-    year: 2026,
-    status: "Published" as const,
-  },
-  {
-    id: 12,
-    title:
-      "System for Automated CPR Delivery In Prehospital Cardiac Emergencies",
-    inventors: "Dr. Moumita Chakraborty",
-    applicationNo: "466951-001",
-    date: "23/07/2025",
-    year: 2025,
-    status: "Granted" as const,
-  },
 ];
 
 export const phdScholars = [

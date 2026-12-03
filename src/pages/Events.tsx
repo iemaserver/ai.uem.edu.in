@@ -77,7 +77,7 @@ const Events = () => {
                     <div className="w-24 bg-primary flex flex-col items-center justify-center text-primary-foreground shrink-0 p-4">
                       <span className="font-mono font-bold text-2xl">{d.getDate()}</span>
                       <span className="text-xs uppercase font-body">{d.toLocaleString("default", { month: "short" })}</span>
-                      <span className="text-xs font-body opacity-70">{d.getFullYear()}</span>
+                      <span className="text-xs font-body opacity-90">{d.getFullYear()}</span>
                       {endD && (
                         <>
                           <div className="w-8 h-px bg-primary-foreground/30 my-1" />

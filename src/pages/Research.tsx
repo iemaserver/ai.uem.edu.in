@@ -59,7 +59,7 @@ const Research = () => {
               ].map((s) => (
               <div key={s.label}>
                 <div className="font-mono font-bold text-3xl text-primary-foreground">{s.val}</div>
-                <div className="text-xs uppercase tracking-wider text-primary-foreground/60 mt-1 font-body">{s.label}</div>
+                <div className="text-xs uppercase tracking-wider text-primary-foreground/85 mt-1 font-body">{s.label}</div>
               </div>
             ))}
           </div>

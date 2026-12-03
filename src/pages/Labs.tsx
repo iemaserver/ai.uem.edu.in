@@ -17,7 +17,7 @@ const Labs = () => (
           {labs.map((lab) => (
             <Link key={lab.id} to={`/labs/${lab.id}`} className="bg-card border border-border rounded-lg overflow-hidden card-hover group">
               <div className="aspect-video bg-secondary flex items-center justify-center">
-                <span className="font-display font-bold text-2xl text-muted-foreground/30">{lab.name}</span>
+                <span className="font-display font-bold text-2xl text-muted-foreground/60">{lab.name}</span>
               </div>
               <div className="p-6">
                 <h3 className="font-display font-bold text-lg text-foreground mb-2">{lab.name}</h3>

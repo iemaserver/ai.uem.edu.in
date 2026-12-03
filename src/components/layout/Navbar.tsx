@@ -61,7 +61,7 @@ const Navbar = () => {
                 className={`flex items-center gap-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ${
                   location.pathname === link.href || location.pathname.startsWith(link.href + "/")
                     ? "text-primary"
-                    : "text-foreground/70 hover:text-foreground hover:bg-secondary"
+                    : "text-foreground/85 hover:text-foreground hover:bg-secondary"
                 }`}
               >
                 {link.label}
@@ -87,7 +87,7 @@ const Navbar = () => {
         {/* Right side */}
         <div className="flex items-center gap-2">
           <button className="p-2 rounded-md hover:bg-secondary transition-colors" aria-label="Search">
-            <Search className="w-5 h-5 text-foreground/60" />
+            <Search className="w-5 h-5 text-foreground/85" />
           </button>
           <button
             className="lg:hidden p-2 rounded-md hover:bg-secondary transition-colors"

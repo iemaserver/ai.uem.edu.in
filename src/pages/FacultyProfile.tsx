@@ -65,11 +65,11 @@ const FacultyProfile = () => {
     <div>
       <section className="bg-primary py-16">
         <div className="container">
-          <Link to="/faculty" className="inline-flex items-center gap-1 text-primary-foreground/70 text-sm font-body mb-3 hover:text-primary-foreground transition-colors">
+          <Link to="/faculty" className="inline-flex items-center gap-1 text-primary-foreground/90 text-sm font-body mb-3 hover:text-primary-foreground transition-colors">
             <ArrowLeft className="w-4 h-4" /> All Faculty
           </Link>
           <h1 className="font-display text-3xl md:text-[38px] font-bold text-primary-foreground">{member.name}</h1>
-          <p className="text-primary-foreground/70 font-body mt-1">{member.designation}</p>
+          <p className="text-primary-foreground/90 font-body mt-1">{member.designation}</p>
         </div>
       </section>
 

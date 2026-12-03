@@ -68,7 +68,7 @@ const PhdScholars = () => {
                       Supervisor: {s.supervisor}{s.coSupervisor && ` · Co-supervisor: ${s.coSupervisor}`}
                     </p>
                     {s.topic && (
-                      <p className="text-sm text-foreground/80 font-body italic mb-2">"{s.topic}"</p>
+                      <p className="text-sm text-foreground/90 font-body italic mb-2">"{s.topic}"</p>
                     )}
                     <p className="text-xs text-muted-foreground font-body mt-2">Joined: {s.yearOfJoining}</p>
                   </div>

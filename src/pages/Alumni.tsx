@@ -54,7 +54,7 @@ const Alumni = () => (
         {/* Network Info */}
         <div className="bg-primary rounded-lg p-8 text-center">
           <h3 className="font-display font-bold text-xl text-primary-foreground mb-2">Join the Alumni Network</h3>
-          <p className="text-sm text-primary-foreground/70 font-body mb-4 max-w-lg mx-auto">
+          <p className="text-sm text-primary-foreground/90 font-body mb-4 max-w-lg mx-auto">
             Stay connected with the department and fellow alumni. Register to get updates on alumni meets, mentorship programs, and networking events.
           </p>
           <a href="mailto:alumni.cseaiml@uem.edu.in" className="inline-flex items-center gap-2 bg-accent text-accent-foreground px-6 py-2.5 rounded-md text-sm font-semibold font-body hover:bg-accent-light transition-colors">

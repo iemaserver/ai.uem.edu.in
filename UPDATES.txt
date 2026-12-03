@@ -237,6 +237,14 @@ DATE: 2026-09-08 (Status: Learned Rule & Publication Author Standardization)
     - UI Badges Updated: Removed the faculty incharge metadata badge and unused `User` icon from both the laboratory card overview grid (`Labs.tsx`) and the laboratory details banner (`LabDetail.tsx`).
     - Testing & Packaging: Verified all 19 unit tests in `department.test.ts` pass cleanly. Rebuilt production bundle and updated `dist.zip` (in workspace root and on Desktop at `C:\Users\Prof. Kishan Singh\Desktop\dist.zip`).
 
+40. Removed Two Patents & Darkened Muted/Low-Contrast Text Colors for VA Panel Monitors (departmentData.ts, department.test.ts, index.css, components & pages)
+    - Patents Removed: Removed Patent #11 ("Intelligent IoT-Based Acoustic Leakage Detection and Predictive Monitoring in Pipeline Infrastructure", Application No. IN202641010124) and Patent #12 ("System for Automated CPR Delivery In Prehospital Cardiac Emergencies", Design No. 466951-001) from `patents` in `src/data/departmentData.ts` (10 patents remaining).
+    - Unit Tests Updated: Updated `src/test/department.test.ts` to assert `patents.length === 10` and verify neither `IN202641010124` nor `466951-001` is present.
+    - VA Panel Contrast Improvements:
+      - Darkened `--muted-foreground` and `--text-muted` in `src/index.css` from `218 11% 65%` to `218 20% 30%`, and `--text-secondary` from `220 13% 34%` to `220 20% 24%`, making all secondary/less-highlighted text clearly readable on normal VA panel monitors.
+      - Removed `text-muted-foreground/70` fading in `Placements.tsx`, strengthened `Labs.tsx` placeholder label (`text-muted-foreground/60`), and increased low-opacity text classes across `Navbar.tsx`, `Footer.tsx`, `TopBar.tsx`, `HeroSection.tsx`, `NoticesSection.tsx`, `Research.tsx`, `About.tsx`, `VisionMission.tsx`, `PhdScholars.tsx`, `AcademicsCalendar.tsx`, `LabDetail.tsx`, `Alumni.tsx`, `Events.tsx`, and `FacultyProfile.tsx`.
+    - Testing & Build: Verified all 19 unit tests in `department.test.ts` and `example.test.ts` pass cleanly (`2 test files, 19 tests passed`), and verified `npm run build` outputs a clean production bundle into `dist/`.
+
 ================================================================================
 
 

@@ -257,15 +257,10 @@ describe("Department Data Integrity", () => {
       expect(["Filed", "Published", "Granted"]).toContain(p.status);
     });
 
-    expect(patents.length).toBe(12);
-    const patent12 = patents.find((p) => p.id === 12);
-    expect(patent12).toBeDefined();
-    expect(patent12?.inventors).toBe("Dr. Moumita Chakraborty");
-    expect(patent12?.applicationNo).toBe("466951-001");
-    expect(patent12?.date).toBe("23/07/2025");
-    expect(patent12?.year).toBe(2025);
-    expect(patent12?.status).toBe("Granted");
-    expect(getAcademicYear(patent12?.date || patent12?.applicationNo, patent12?.year)).toBe("2025-2026");
+    expect(patents.length).toBe(10);
+    const removedAppNos = patents.map((p) => p.applicationNo);
+    expect(removedAppNos).not.toContain("IN202641010124");
+    expect(removedAppNos).not.toContain("466951-001");
   });
 
   it("should have valid events with dates mappable to academic years", () => {

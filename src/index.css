@@ -29,7 +29,7 @@
     --secondary-foreground: 222 47% 11%;
 
     --muted: 222 33% 95%;
-    --muted-foreground: 218 11% 65%;
+    --muted-foreground: 218 20% 30%;
 
     --accent: 37 91% 44%;
     --accent-foreground: 0 0% 100%;
@@ -60,8 +60,8 @@
 
     /* Text hierarchy */
     --text-primary: 222 47% 11%;
-    --text-secondary: 220 13% 34%;
-    --text-muted: 218 11% 65%;
+    --text-secondary: 220 20% 24%;
+    --text-muted: 218 20% 30%;
   }
 
   .dark {

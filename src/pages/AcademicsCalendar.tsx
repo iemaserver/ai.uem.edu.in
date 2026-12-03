@@ -26,7 +26,7 @@ const AcademicsCalendar = () => {
         <div className="container">
           <Link
             to="/academics"
-            className="inline-flex items-center gap-1 text-primary-foreground/70 text-sm font-body mb-3 hover:text-primary-foreground transition-colors"
+            className="inline-flex items-center gap-1 text-primary-foreground/90 text-sm font-body mb-3 hover:text-primary-foreground transition-colors"
           >
             <ArrowLeft className="w-4 h-4" /> Back to Academics
           </Link>
@@ -116,7 +116,7 @@ const AcademicsCalendar = () => {
           {/* Notice box */}
           <div className="bg-accent/10 border border-accent/20 rounded-lg p-5 flex items-start gap-3">
             <AlertCircle className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-            <div className="text-xs text-foreground/80 font-body leading-relaxed">
+            <div className="text-xs text-foreground/90 font-body leading-relaxed">
               <p className="font-semibold text-foreground mb-1">Important Notice regarding Schedules</p>
               Dates are subject to institutional modifications per University guidelines. Students are advised to periodically consult departmental circulars and the notice board for real-time exam notifications.
             </div>

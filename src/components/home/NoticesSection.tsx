@@ -30,7 +30,7 @@ const NoticesSection = () => {
             <div className="overflow-hidden relative flex-1">
               <div className="animate-marquee whitespace-nowrap py-2 px-4">
                 {importantNotices.map((n, i) => (
-                  <span key={n.id} className="text-sm text-foreground/80 font-body">
+                  <span key={n.id} className="text-sm text-foreground/90 font-body">
                     {n.title}
                     {i < importantNotices.length - 1 && (
                       <span className="mx-6 text-accent">•</span>
@@ -39,7 +39,7 @@ const NoticesSection = () => {
                 ))}
                 {/* Duplicate for seamless loop */}
                 {importantNotices.map((n, i) => (
-                  <span key={`dup-${n.id}`} className="text-sm text-foreground/80 font-body">
+                  <span key={`dup-${n.id}`} className="text-sm text-foreground/90 font-body">
                     {n.title}
                     {i < importantNotices.length - 1 && (
                       <span className="mx-6 text-accent">•</span>

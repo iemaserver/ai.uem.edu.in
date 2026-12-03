@@ -61,7 +61,7 @@ const Placements = () => {
               <p className="text-xs text-muted-foreground font-body font-medium">
                 Total Placement Offers
               </p>
-              <p className="text-[11px] text-muted-foreground/70 font-mono mt-0.5">
+              <p className="text-[11px] text-muted-foreground font-mono mt-0.5">
                 Batches 2021-25 & 2022-26
               </p>
             </div>
@@ -74,7 +74,7 @@ const Placements = () => {
               <p className="text-xs text-muted-foreground font-body font-medium">
                 Recruiting Partners
               </p>
-              <p className="text-[11px] text-muted-foreground/70 font-mono mt-0.5">
+              <p className="text-[11px] text-muted-foreground font-mono mt-0.5">
                 Top MNCs & Tech Leaders
               </p>
             </div>
@@ -87,7 +87,7 @@ const Placements = () => {
               <p className="text-xs text-muted-foreground font-body font-medium">
                 Higher Studies Admitted
               </p>
-              <p className="text-[11px] text-muted-foreground/70 font-mono mt-0.5">
+              <p className="text-[11px] text-muted-foreground font-mono mt-0.5">
                 UK & Premier National Univs
               </p>
             </div>
@@ -100,7 +100,7 @@ const Placements = () => {
               <p className="text-xs text-muted-foreground font-body font-medium">
                 Multiple Offer Holders
               </p>
-              <p className="text-[11px] text-muted-foreground/70 font-mono mt-0.5">
+              <p className="text-[11px] text-muted-foreground font-mono mt-0.5">
                 Students with 2+ job offers
               </p>
             </div>

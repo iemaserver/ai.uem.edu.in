@@ -6,7 +6,7 @@ const VisionMission = () => (
     {/* Hero */}
     <section className="bg-primary py-16">
       <div className="container">
-        <Link to="/about" className="inline-flex items-center gap-1 text-primary-foreground/70 text-sm font-body mb-3 hover:text-primary-foreground transition-colors">
+        <Link to="/about" className="inline-flex items-center gap-1 text-primary-foreground/90 text-sm font-body mb-3 hover:text-primary-foreground transition-colors">
           <ArrowLeft className="w-4 h-4" /> Back to About
         </Link>
         <p className="text-accent text-[11px] font-bold uppercase tracking-[2px] mb-2 font-body">Our Vision</p>
@@ -20,7 +20,7 @@ const VisionMission = () => (
           <p className="section-label">Our Vision</p>
           <h2 className="section-title">Vision</h2>
         </div>
-        <blockquote className="border-l-4 border-accent pl-6 py-2 text-lg font-display text-foreground/80 italic mb-12">
+        <blockquote className="border-l-4 border-accent pl-6 py-2 text-lg font-display text-foreground/90 italic mb-12">
           "Our vision is to be the forerunner in AI and ML and to generate globally employable graduates with ethical principles who are dedicated to creating a thriving country."
         </blockquote>
 

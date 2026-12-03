@@ -21,11 +21,11 @@ const LabDetail = () => {
     <div>
       <section className="bg-primary py-16">
         <div className="container">
-          <Link to="/labs" className="inline-flex items-center gap-1 text-primary-foreground/70 text-sm font-body mb-3 hover:text-primary-foreground transition-colors">
+          <Link to="/labs" className="inline-flex items-center gap-1 text-primary-foreground/90 text-sm font-body mb-3 hover:text-primary-foreground transition-colors">
             <ArrowLeft className="w-4 h-4" /> All Labs
           </Link>
           <h1 className="font-display text-3xl md:text-[38px] font-bold text-primary-foreground">{lab.name}</h1>
-          <div className="flex items-center gap-4 mt-2 text-sm text-primary-foreground/70 font-body">
+          <div className="flex items-center gap-4 mt-2 text-sm text-primary-foreground/90 font-body">
             <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> {lab.location}</span>
           </div>
         </div>
