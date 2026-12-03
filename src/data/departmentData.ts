@@ -2385,7 +2385,7 @@ export const patents: Patent[] = [
     inventors: "Prof. (Dr.) Sudipta Sahana",
     applicationNo: "IN202541001234",
     year: 2025,
-    status: "Filed" as const,
+    status: "Published" as const,
   },
   {
     id: 2,
@@ -2394,7 +2394,7 @@ export const patents: Patent[] = [
     inventors: "Prof. (Dr.) Aniruddha Ghosh",
     applicationNo: "PCT/IN2025/050234",
     year: 2025,
-    status: "Filed" as const,
+    status: "Published" as const,
   },
   {
     id: 3,
@@ -2427,7 +2427,7 @@ export const patents: Patent[] = [
     inventors: "Prof. (Dr.) Sudipta Sahana",
     applicationNo: "IN202541006789",
     year: 2025,
-    status: "Filed" as const,
+    status: "Published" as const,
   },
   {
     id: 7,
@@ -2462,6 +2462,28 @@ export const patents: Patent[] = [
     applicationNo: "IN202641010123",
     year: 2026,
     status: "Filed" as const,
+  },
+  {
+    id: 11,
+    title:
+      "Community-Assisted Wearable Personal Safety and Emergency Response System",
+    inventors:
+      "Bipladip Saha, Anisha Majumdar, Bittu Sharma, Anwesha Das, Prof. Kishan Singh",
+    applicationNo: "202631121068",
+    date: "16/10/2026",
+    year: 2026,
+    status: "Published" as const,
+  },
+  {
+    id: 12,
+    title:
+      "Alert-Blackbox: Multi-Sensor Vehicle Accident Detection and Post-Crash Occupant Monitoring Device with Driver-Cancellable Alert",
+    inventors:
+      "Soumyadeep Biswas, Saptak Chaki, Soham Mondal, Saptarshi Roy, Sayan Jana, Prof. Kishan Singh",
+    applicationNo: "202631123378",
+    date: "23/10/2026",
+    year: 2026,
+    status: "Published" as const,
   },
 ];
 

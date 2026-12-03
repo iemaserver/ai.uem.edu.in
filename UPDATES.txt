@@ -245,6 +245,19 @@ DATE: 2026-09-08 (Status: Learned Rule & Publication Author Standardization)
       - Removed `text-muted-foreground/70` fading in `Placements.tsx`, strengthened `Labs.tsx` placeholder label (`text-muted-foreground/60`), and increased low-opacity text classes across `Navbar.tsx`, `Footer.tsx`, `TopBar.tsx`, `HeroSection.tsx`, `NoticesSection.tsx`, `Research.tsx`, `About.tsx`, `VisionMission.tsx`, `PhdScholars.tsx`, `AcademicsCalendar.tsx`, `LabDetail.tsx`, `Alumni.tsx`, `Events.tsx`, and `FacultyProfile.tsx`.
     - Testing & Build: Verified all 19 unit tests in `department.test.ts` and `example.test.ts` pass cleanly (`2 test files, 19 tests passed`), and verified `npm run build` outputs a clean production bundle into `dist/`.
 
+41. Added Two Published 2026 Patents (departmentData.ts, department.test.ts)
+    - Patent #11 Added: "Community-Assisted Wearable Personal Safety and Emergency Response System" by Bipladip Saha, Anisha Majumdar, Bittu Sharma, Anwesha Das, Prof. Kishan Singh (Application No. 202631121068, date 16/10/2026, year 2026, status "Published", AY 2026-2027).
+    - Patent #12 Added: "Alert-Blackbox: Multi-Sensor Vehicle Accident Detection and Post-Crash Occupant Monitoring Device with Driver-Cancellable Alert" by Soumyadeep Biswas, Saptak Chaki, Soham Mondal, Saptarshi Roy, Sayan Jana, Prof. Kishan Singh (Application No. 202631123378, date 23/10/2026, year 2026, status "Published", AY 2026-2027).
+    - Automated Verification: Updated `src/test/department.test.ts` to assert all 12 patents, dates, statuses, and 2026-2027 academic session mapping; verified `npm test` (19/19 passed) and `npm run build` cleanly.
+
+42. Updated Matching Patent Statuses (departmentData.ts, department.test.ts)
+    - Statuses Updated to "Published":
+      - Patent #1 ("Attend-Ease: Face Recognition Based Automated Attendance Recording System"): Filed -> Published
+      - Patent #2 ("A System Based on Data Hiding Technique for Efficient Quality Access Control of Images and a Method Thereof"): Filed -> Published
+      - Patent #6 ("Tap2Key: Bluetooth-Based USB Hardware Password Manager with 2-Factor Authentication for Secure and Cross-Platform Credential Management"): Filed -> Published
+    - Already Matching: Patent #7 ("Adaptive Wearable Navigation System...", Filed) and Patent #8 ("Smart Walker with Health Assistance & Emergency Alert System", Published).
+    - Verification: Updated `src/test/department.test.ts`, ran `npm test` (19/19 passed) and `npm run build` cleanly.
+
 ================================================================================
 
 

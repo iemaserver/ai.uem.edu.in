@@ -257,10 +257,30 @@ describe("Department Data Integrity", () => {
       expect(["Filed", "Published", "Granted"]).toContain(p.status);
     });
 
-    expect(patents.length).toBe(10);
+    expect(patents.length).toBe(12);
     const removedAppNos = patents.map((p) => p.applicationNo);
     expect(removedAppNos).not.toContain("IN202641010124");
     expect(removedAppNos).not.toContain("466951-001");
+
+    const patent11 = patents.find((p) => p.id === 11);
+    expect(patent11).toBeDefined();
+    expect(patent11?.applicationNo).toBe("202631121068");
+    expect(patent11?.date).toBe("16/10/2026");
+    expect(patent11?.status).toBe("Published");
+    expect(getAcademicYear(patent11?.date || patent11?.applicationNo, patent11?.year)).toBe("2026-2027");
+
+    const patent12 = patents.find((p) => p.id === 12);
+    expect(patent12).toBeDefined();
+    expect(patent12?.applicationNo).toBe("202631123378");
+    expect(patent12?.date).toBe("23/10/2026");
+    expect(patent12?.status).toBe("Published");
+    expect(getAcademicYear(patent12?.date || patent12?.applicationNo, patent12?.year)).toBe("2026-2027");
+
+    expect(patents.find((p) => p.id === 1)?.status).toBe("Published");
+    expect(patents.find((p) => p.id === 2)?.status).toBe("Published");
+    expect(patents.find((p) => p.id === 6)?.status).toBe("Published");
+    expect(patents.find((p) => p.id === 7)?.status).toBe("Filed");
+    expect(patents.find((p) => p.id === 8)?.status).toBe("Published");
   });
 
   it("should have valid events with dates mappable to academic years", () => {
