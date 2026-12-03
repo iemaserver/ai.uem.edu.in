@@ -15,6 +15,7 @@ dist-ssr
 *.docx
 *.xlsx
 GEMINI.md
+UPDATES.txt
 parsed_*.json
 scratch_*
 
